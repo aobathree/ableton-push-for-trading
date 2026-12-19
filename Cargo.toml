@@ -1,0 +1,18 @@
+[package]
+name = "push-trading"
+description = "Ableton Push 2 を、複数銘柄の裁量取引の操作盤にする Rust の部品とデモ"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.90"
+license = "MIT"
+repository = "https://github.com/aobathree/ableton-push-for-trading"
+publish = false
+
+[dependencies]
+crossterm = "0.29.0"
+fontdue = "0.9.5"
+midir = "0.11.2"
+nusb = "0.2.9"
+
+[lints.rust]
+unsafe_code = "forbid"
