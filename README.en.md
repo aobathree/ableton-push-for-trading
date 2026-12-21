@@ -13,6 +13,9 @@ To connect to a real broker, implement the `Desk` trait yourself (see the [integ
 
 (Display on top, pads below. Rendered by the program; colors on the real device differ slightly. The demo uses a Christmas theme by default.)
 
+- **Article**: [Ableton Pushでトレードしてみた](https://qiita.com/aobathree/items/5f0109f57fe4f4afcd55) (Qiita, in Japanese)
+- **Video**: [the demo running on a Push 2](https://youtube.com/shorts/S37PBC_Cvj4) (YouTube)
+
 ## Try it
 
 Without a Push 2, in the terminal (`1`–`4` are the buttons, `q` quits):

@@ -12,6 +12,9 @@ Ableton Live は使いません。Windows と Mac（Apple シリコン）で、P
 
 （上が表示、下がパッド。プログラムが書き出した絵で、実機の見え方とは色が少し違います。デモの色は、クリスマスの配色です）
 
+- **記事**: [Ableton Pushでトレードしてみた](https://qiita.com/aobathree/items/5f0109f57fe4f4afcd55)（Qiita）
+- **動画**: [デモを動かしている様子](https://youtube.com/shorts/S37PBC_Cvj4)（YouTube）
+
 ## ねらい
 
 証券会社の画面は、たいてい 1 銘柄ずつ操作します。銘柄を選び、建玉を選び、数量を確かめ、注文を押す。4 銘柄を持っていると、それが 4 回です。
