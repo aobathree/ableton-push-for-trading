@@ -11,7 +11,7 @@ To connect to a real broker, implement the `Desk` trait yourself (see the [integ
 
 ![The board while the market is open, in Christmas colors](docs/board-holding.png)
 
-(Display on top, pads below. Rendered by the program; colors on the real device differ slightly. The demo uses a Christmas theme by default.)
+(Display on top, pads below. The display is rendered by the program; the device around it is drawn to look like the real one, so button positions and pad colors differ slightly. The demo uses a Christmas theme by default.)
 
 - **Article**: [Ableton Pushでトレードしてみた](https://qiita.com/aobathree/items/5f0109f57fe4f4afcd55) (Qiita, in Japanese)
 - **Video**: [the demo running on a Push 2](https://youtube.com/shorts/S37PBC_Cvj4) (YouTube)
@@ -29,6 +29,29 @@ With a Push 2 connected (quit Ableton Live first):
 ```bash
 cargo run --release -- demo
 ```
+
+## Sixteen stocks
+
+A second board shows 16 stocks on two pages of eight ([design notes](docs/design-16.md), in Japanese):
+
+- The Page buttons switch between the two pages.
+- All 64 pads place limit orders: the upper four rows sell, the lower four rows buy. Limit orders only close a position: a long position closes with the upper rows, a short one with the lower rows. They never add to a position. Press again to cancel.
+- Hold the Record button for one second to cancel every limit order and close every position at market.
+
+```bash
+cargo run --release -- demo16 --view text
+```
+
+```bash
+cargo run --release -- demo16
+```
+
+The first runs without a Push 2, the second with one. `demo16` uses the standard colors by default (`--theme christmas` for the Christmas colors).
+
+These three features were tested with a real Push 2 on Windows (2026-12-22; not yet on a Mac).
+**Resting a hand on the pads can place a limit order.** Keep your hands off the pads while they are lit.
+
+Version 0.2.0 added the 16-stock board and a new `limits` field to `Row`. If you implemented `Desk` against 0.1.0, add `limits: Vec::new()` where you build a `Row`.
 
 ## The board
 

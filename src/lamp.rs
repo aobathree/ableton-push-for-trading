@@ -110,6 +110,32 @@ pub const BUTTONS: [Button; 65] = [
     white("session", 51),
 ];
 
+/// 表示のすぐ下のボタン 8 つ（左から）のコントロールチェンジの番号。カラーのランプ。
+pub const LOWER_BUTTONS: [u8; 8] = [20, 21, 22, 23, 24, 25, 26, 27];
+
+/// 表示のすぐ下のボタン（左から 0〜7）のランプの指示。点けたまま。色の番号が 0 なら消灯。
+pub fn lower_message(index: usize, value: u8) -> Option<[u8; 3]> {
+    let number = *LOWER_BUTTONS.get(index)?;
+    (value <= 127).then_some([0xB0, number, value])
+}
+
+/// Page 左・Page 右のボタンのコントロールチェンジの番号。白のランプ（値は明るさ）。
+pub const PAGE_BUTTONS: [u8; 2] = [62, 63];
+
+/// Page のボタン（0 = 左、1 = 右）のランプの指示。明るさが 0 なら消灯。
+pub fn page_message(index: usize, value: u8) -> Option<[u8; 3]> {
+    let number = *PAGE_BUTTONS.get(index)?;
+    (value <= 127).then_some([0xB0, number, value])
+}
+
+/// Record のボタン（左下の赤い丸）のコントロールチェンジの番号。カラーのランプ。
+pub const RECORD_BUTTON: u8 = 86;
+
+/// Record のボタンのランプの指示。点けたまま。色の番号が 0 なら消灯。
+pub fn record_message(value: u8) -> Option<[u8; 3]> {
+    (value <= 127).then_some([0xB0, RECORD_BUTTON, value])
+}
+
 /// 名前（`shift`、`lower1` など）でボタンを探す。
 pub fn button(name: &str) -> Option<Button> {
     BUTTONS.iter().copied().find(|b| b.name == name)
@@ -232,6 +258,35 @@ mod tests {
                 b.name
             );
         }
+    }
+
+    #[test]
+    fn lower_buttons_match_the_table() {
+        for (i, number) in LOWER_BUTTONS.into_iter().enumerate() {
+            assert_eq!(button(&format!("lower{}", i + 1)).unwrap().number, number);
+            assert_eq!(lower_message(i, 127), Some([0xB0, number, 127]));
+        }
+        assert_eq!(lower_message(8, 127), None);
+        assert_eq!(lower_message(0, 128), None);
+    }
+
+    #[test]
+    fn the_record_button_matches_the_table() {
+        let b = button("record").unwrap();
+        assert_eq!(b.number, RECORD_BUTTON);
+        assert_eq!(record_message(127), Some([0xB0, b.number, 127]));
+        assert_eq!(record_message(128), None);
+    }
+
+    #[test]
+    fn page_buttons_match_the_table() {
+        for (i, name) in ["page-left", "page-right"].into_iter().enumerate() {
+            let b = button(name).unwrap();
+            assert_eq!((b.number, b.kind), (PAGE_BUTTONS[i], Kind::White));
+            assert_eq!(page_message(i, 48), Some([0xB0, b.number, 48]));
+        }
+        assert_eq!(page_message(2, 48), None);
+        assert_eq!(page_message(0, 128), None);
     }
 
     #[test]

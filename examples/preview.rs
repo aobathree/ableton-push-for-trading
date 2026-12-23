@@ -103,6 +103,7 @@ fn hard_rows() -> Vec<Row> {
         pnl_yen: Some(pnl_yen),
         heat: Some([30, 60, 120, 255, 200, 110, 50]),
         note: None,
+        limits: Vec::new(),
     };
     let mut rows = vec![
         row(

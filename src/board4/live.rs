@@ -656,6 +656,7 @@ mod tests {
             pnl_yen: None,
             heat: None,
             note: None,
+            limits: Vec::new(),
         };
         board.update(vec![row.clone(), row]);
         let mut desk = Counting {

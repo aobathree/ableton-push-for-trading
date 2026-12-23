@@ -692,6 +692,7 @@ mod tests {
             pnl_yen: Some(8_000),
             heat: Some([0, 40, 100, 255, 200, 80, 30]),
             note: None,
+            limits: Vec::new(),
         }
     }
 

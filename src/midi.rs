@@ -25,7 +25,7 @@ pub enum Message<'a> {
 }
 
 impl<'a> Message<'a> {
-    /// 届いたバイト列を読む。チャンネルは見ない（Push 2 はチャンネル 1 で出す）。
+    /// 届いたバイト列を読む。コントロールチェンジは、チャンネル 1 のものだけを読む（Push 2 はチャンネル 1 で出す）。
     pub fn parse(bytes: &'a [u8]) -> Message<'a> {
         match *bytes {
             [0xFE] => Message::ActiveSensing,
@@ -37,7 +37,7 @@ impl<'a> Message<'a> {
                 },
                 0x80 | 0x90 => Message::NoteOff { note: a },
                 0xA0 => Message::PolyPressure { note: a, value: b },
-                0xB0 => Message::ControlChange {
+                0xB0 if status == 0xB0 => Message::ControlChange {
                     number: a,
                     value: b,
                 },
