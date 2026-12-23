@@ -12,7 +12,8 @@ Ableton Live は使いません。Windows と Mac（Apple シリコン）で、P
 
 （上が表示、下がパッド。表示はプログラムが書き出したもので、本体は実物を見ながら描き足した絵です。ボタンの位置や数、パッドの色は、実機と少し違います。デモの色は、クリスマスの配色です）
 
-- **記事**: [Ableton Pushでトレードしてみた](https://qiita.com/aobathree/items/5f0109f57fe4f4afcd55)（Qiita）
+- **記事**: [Ableton Pushでトレードしてみた](https://qiita.com/aobathree/items/5f0109f57fe4f4afcd55)（Qiita、4 銘柄版）
+- **記事**: [Ableton Pushによるトレード その2](https://qiita.com/aobathree/items/9084bedef5b815bfbdac)（Qiita、16 銘柄版）
 - **動画**: [デモを動かしている様子](https://youtube.com/shorts/S37PBC_Cvj4)（YouTube）
 
 ## ねらい
