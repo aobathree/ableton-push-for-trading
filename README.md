@@ -12,9 +12,20 @@ Ableton Live は使いません。Windows と Mac（Apple シリコン）で、P
 
 （上が表示、下がパッド。表示はプログラムが書き出したもので、本体は実物を見ながら描き足した絵です。ボタンの位置や数、パッドの色は、実機と少し違います。デモの色は、クリスマスの配色です）
 
-- **記事**: [Ableton Pushでトレードしてみた](https://qiita.com/aobathree/items/5f0109f57fe4f4afcd55)（Qiita、4 銘柄版）
-- **記事**: [Ableton Pushによるトレード その2](https://qiita.com/aobathree/items/9084bedef5b815bfbdac)（Qiita、16 銘柄版）
 - **動画**: [デモを動かしている様子](https://youtube.com/shorts/S37PBC_Cvj4)（YouTube）
+
+## くわしい記事
+
+作ったねらい、盤面の設計、中の仕組みは、記事に書きました。
+
+| | 日本語（Qiita） | English (aobathree.com) |
+|---|---|---|
+| 4 銘柄版 | [Ableton Pushでトレードしてみた](https://qiita.com/aobathree/items/5f0109f57fe4f4afcd55) | [I Tried Trading with Ableton Push](https://aobathree.com/en/research/ableton-push-trading/) |
+| 16 銘柄版 | [Ableton Pushによるトレード その2](https://qiita.com/aobathree/items/9084bedef5b815bfbdac) | [Trading with Ableton Push, Part 2](https://aobathree.com/en/research/ableton-push-trading-2/) |
+
+この 2 本は、連載「MIDI インタフェースを活用したトレード」（全 4 回）の第 3 回と第 4 回です。
+第 1 回と第 2 回は、足で踏む [softstep-for-trading](https://github.com/aobathree/softstep-for-trading) の話です。
+4 回ぶんの要約は [aobathree.com の研究のページ](https://aobathree.com/ja/research/#midi-trading)にあります。
 
 ## ねらい
 

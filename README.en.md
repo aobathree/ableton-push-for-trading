@@ -13,9 +13,20 @@ To connect to a real broker, implement the `Desk` trait yourself (see the [integ
 
 (Display on top, pads below. The display is rendered by the program; the device around it is drawn to look like the real one, so button positions and pad colors differ slightly. The demo uses a Christmas theme by default.)
 
-- **Article**: [Ableton Pushでトレードしてみた](https://qiita.com/aobathree/items/5f0109f57fe4f4afcd55) (Qiita, in Japanese; the 4-symbol board)
-- **Article**: [Ableton Pushによるトレード その2](https://qiita.com/aobathree/items/9084bedef5b815bfbdac) (Qiita, in Japanese; the 16-symbol board)
 - **Video**: [the demo running on a Push 2](https://youtube.com/shorts/S37PBC_Cvj4) (YouTube)
+
+## Articles
+
+The motivation, the board design and the internals are described in two articles.
+They were first published in Japanese on Qiita; full English translations are on aobathree.com.
+
+| | English (aobathree.com) | Japanese original (Qiita) |
+|---|---|---|
+| The 4-symbol board | [I Tried Trading with Ableton Push](https://aobathree.com/en/research/ableton-push-trading/) | [Ableton Pushでトレードしてみた](https://qiita.com/aobathree/items/5f0109f57fe4f4afcd55) |
+| The 16-symbol board | [Trading with Ableton Push, Part 2](https://aobathree.com/en/research/ableton-push-trading-2/) | [Ableton Pushによるトレード その2](https://qiita.com/aobathree/items/9084bedef5b815bfbdac) |
+
+These are parts 3 and 4 of the four-part series [Trading with MIDI Interfaces](https://aobathree.com/en/research/#midi-trading).
+Parts 1 and 2 are about trading by foot with [softstep-for-trading](https://github.com/aobathree/softstep-for-trading).
 
 ## Try it
 
